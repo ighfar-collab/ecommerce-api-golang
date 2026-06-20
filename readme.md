@@ -12,6 +12,7 @@ RESTful API untuk sistem E-Commerce yang dibangun menggunakan Golang, Gin Framew
 - Shopping Cart
 - Checkout Order
 - MySQL Database Integration
+- Docker Support
 - RESTful API Architecture
 
 ## Tech Stack
@@ -299,7 +300,6 @@ Authorization: Bearer YOUR_TOKEN
 # Future Improvements
 
 - Swagger Documentation
-- Docker Support
 - Unit Testing
 - Redis Caching
 - Pagination
